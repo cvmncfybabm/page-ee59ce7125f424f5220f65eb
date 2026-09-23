@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5c9dbcdd72f64b05bf138773",
+  "owner": "cvmncfybabm",
+  "repo": "page-ee59ce7125f424f5220f65eb",
+  "title": "GW树洞",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ee59ce7125f424f5220f65eb",
+      "a": "GW树洞",
+      "b": "2027最新官网",
+      "entity": "GW树洞",
+      "brand": "GW树洞",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "854062f8f6482184289b141a8dcb1909f4575b749f41f7dbcc8ac0ab23c6b05e",
+      "content": {
+        "primary_entity": "GW树洞",
+        "keyword1": "GW树洞",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定跨区连接的用户，提供基础版、旗舰版与团队版三档订阅，月付价格分别为 ¥15、¥35 和 ¥85，按年付可享 ¥150、¥350 与 ¥850 的优惠价。基础版每月 100GB 流量、支持 3 台设备，适合手机与电脑轻度使用；旗舰版每月 300GB、支持 5 台设备，并加入 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备，附带 VIP 专属高带宽节点和企业定制路由。用户可先确认自己的设备数量与月流量需求，再结合订阅周期选择套餐，并在对应客户端中完成订阅配置。",
+          "AI_HERO_SUBTITLE": "三档套餐灵活选，设备流量按需配",
+          "AI_HERO_INTRO": "GW树洞提供基础版、旗舰版与团队版三档海外加速订阅，分别覆盖 3 台、5 台与 20 台设备，月流量从 100GB 到 1000GB。旗舰版和团队版在流媒体解锁、专线加速与带宽资源上逐级提升，用户可以根据设备数量、使用场景和订阅周期做选择。",
+          "AI_VISUAL_TITLE": "多设备套餐灵活切换",
+          "AI_HIGHLIGHT_1": "三档月付：15、35、85 元",
+          "AI_HIGHLIGHT_2": "年付优惠：最低 150 元起",
+          "AI_HIGHLIGHT_3": "设备数 3 台至 20 台可选",
+          "AI_FEATURES_TITLE": "套餐、设备与周期",
+          "AI_FEATURES_INTRO": "从实际使用规模出发，梳理订阅选择时最需要留意的三个维度。",
+          "AI_FEATURE_TITLE_1": "按流量档位选择",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，先估算每月视频与下载用量再决定。",
+          "AI_FEATURE_TITLE_2": "按设备数量选择",
+          "AI_FEATURE_TEXT_2": "3 台、5 台与 20 台三档并发设备限制，手机、电脑与平板可按需分配在线额度。",
+          "AI_FEATURE_TITLE_3": "按订阅周期选择",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付优惠，按月 15 元到年付 150 元起，长期使用可优先考虑年付方案。",
+          "AI_CLIENTS_TITLE": "按设备挑选客户端",
+          "AI_CLIENTS_INTRO": "不同系统可选择对应的客户端软件，配置前确认设备系统版本与订阅链接格式。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻量个人用户，旗舰版适合多设备与游戏加速需求，团队版面向高流量多人协作场景。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_GUIDE_INTRO": "从确认需求到导入订阅，按顺序完成三个步骤即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据每月流量和同时在线设备数，在基础版、旗舰版与团队版之间选定一档。",
+          "AI_STEP_TITLE_2": "查看设备适配要求",
+          "AI_STEP_TEXT_2": "核对所用手机、电脑或平板的系统版本，确认可用客户端与订阅链接类型。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "打开对应客户端，按照其文档指引粘贴订阅链接并完成节点导入。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松连接",
+          "AI_CLOSING_TEXT": "先确认设备数与月流量，再选定订阅周期，让 GW树洞 为你的跨区连接提供稳定支撑。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。轻度浏览选基础版，追剧与游戏可考虑旗舰版，多人共享选团队版。",
+          "AI_FAQ_ANSWER_2": "基础版 3 台，旗舰版 5 台，团队版 20 台。按常用设备数量选择，多设备同时在线不互相顶掉。",
+          "AI_FAQ_ANSWER_3": "基础版解锁基础流媒体，旗舰版全节点原生流媒体解锁并加入 IPLC 专线游戏加速优化，团队版有 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FAQ_ANSWER_4": "客户端安装后通过订阅链接导入配置，具体入口与步骤以各客户端文档为准，按文档操作即可完成。",
+          "AI_FAQ_ANSWER_5": "月付灵活，按年付价格更低：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。长期使用选年付更划算。",
+          "AI_FAQ_QUESTION_1": "不同套餐的每月流量有什么区别？",
+          "AI_FAQ_QUESTION_2": "每个套餐分别支持几台设备？",
+          "AI_FAQ_QUESTION_3": "流媒体解锁和专线加速各套餐怎么区分？",
+          "AI_FAQ_QUESTION_4": "订阅导入客户端需要注意什么？",
+          "AI_FAQ_QUESTION_5": "月付和按年付怎么选更合适？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "foofriendsjc.com",
+    "host": "foofriendsjc.com"
+  },
+  "file_hashes": {
+    "index.html": "bcdecb69981462c6444bb4753fa4722778cecd8d132f77342cd0e8a5f1eedbea",
+    "sitemap.xml": "ceea802d7e3dae805cb8af1a57741b8218446959efdb6c85b7c903cd2d4e53a0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "182650cc88dc991eace9fd04d9bf9a0c6d697410adb39fad45354c6191742963",
+    "robots.txt": "269cddf4fbe7ee1813a84a474d1007483cf7a2cb872b4c1e9a311152b8430bca",
+    "404910098522f0125b3fff7135d834fd.txt": "bb4c46c06eea6cd93dc389327f0ed53a2da1512a11514451ec0a81ea1b9a0cc0"
+  },
+  "revision": "2c28f6da51988daf4dbab7f32366b415852e6c2663d44274d69f32408cf55ae5"
+}
